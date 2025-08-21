@@ -1,0 +1,5 @@
+chunking_method,similarity,accuracy,precision,recall,f1,avg_latency_seconds,num_queries
+fixed,cosine,1.0,1.0,1.0,1.0,0.009396399953402579,2
+fixed,dot,1.0,1.0,1.0,1.0,0.00952820002567023,2
+sentences,cosine,1.0,1.0,1.0,1.0,0.008935249876230955,2
+sentences,dot,1.0,1.0,1.0,1.0,0.010034950100816786,2

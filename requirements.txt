@@ -1,0 +1,39 @@
+# Web framework
+fastapi>=0.95.0
+uvicorn[standard]>=0.22.0
+python-multipart
+
+# PDF & text processing
+pypdf
+nltk
+sentence-transformers
+
+# Math & embeddings
+numpy
+scipy
+
+# OpenAI
+openai 
+
+# Vector DB clients
+pinecone-client
+qdrant-client
+
+# Databases
+sqlalchemy>=1.4.0
+aiosqlite
+motor               # MongoDB async client
+
+# Cache / chat memory
+redis               # async support
+
+# Email
+aiosmtplib
+
+# Validation / HTTP
+pydantic
+httpx
+python-dotenv
+
+# Evaluation metrics
+scikit-learn
